@@ -1,0 +1,29 @@
+# Reddit API credentials
+# Get yours at: https://www.reddit.com/prefs/apps (select "script" type)
+reddit:
+  client_id: ""
+  client_secret: ""
+  user_agent: "DiscussionTrends/1.0 (academic research; by /u/YOUR_USERNAME)"
+
+# Subreddits to monitor (by category)
+subreddits:
+  news:
+    - worldnews
+    - news
+    - geopolitics
+  technology:
+    - technology
+    - science
+  sports:
+    - sports
+    - nba
+    - soccer
+  economics:
+    - economics
+    - finance
+
+# Search settings
+search:
+  time_filter: "week"     # hour, day, week, month, year, all
+  sort_by: "hot"          # hot, new, top, relevance
+  max_posts_per_sub: 50   # max posts to fetch per subreddit
